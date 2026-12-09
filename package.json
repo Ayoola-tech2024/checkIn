@@ -9,7 +9,8 @@
     "dev": "next dev -p 3000 2>&1 | tee dev.log",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "test": "node --test src/lib/geo.test.ts"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",
